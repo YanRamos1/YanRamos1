@@ -36,9 +36,12 @@
 
 | Projeto | O que é |
 |---|---|
+| [🐑 showcase-sheep-server](https://github.com/YanRamos1/showcase-sheep-server) | Servidor caseiro dentro de um celular Android: túnel Cloudflare, deploy por GitHub Actions, métricas e health gate |
+| [🐑 showcase-novelo](https://github.com/YanRamos1/showcase-novelo) | App desktop (Tauri, Rust, TypeScript) com assistente de IA, planos de tarefa, voz e aprovações |
+| [🏁 showcase-plataforma-whitelabel](https://github.com/YanRamos1/showcase-plataforma-whitelabel) | Plataforma white-label multi-tenant (Next.js + Payload CMS) com módulo de delivery |
 | [php-locadora](https://github.com/YanRamos1/php-locadora) | API de locadora com PDO, AJAX e MySQL |
-| [UrnaEletronica](https://github.com/YanRamos1/UrnaEletronica) | Urna eletrônica em JavaScript |
-| [ValidarFormulario](https://github.com/YanRamos1/ValidarFormulario) | Validação de formulário simples em JS |
+
+> Os três primeiros são **vitrines**: arquitetura, decisões e aprendizados. O código fica em repositórios privados.
 
 ## 📊 GitHub
 
