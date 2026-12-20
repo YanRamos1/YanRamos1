@@ -39,9 +39,10 @@
 | [🐑 showcase-sheep-server](https://github.com/YanRamos1/showcase-sheep-server) | Servidor caseiro dentro de um celular Android: túnel Cloudflare, deploy por GitHub Actions, métricas e health gate |
 | [🐑 showcase-novelo](https://github.com/YanRamos1/showcase-novelo) | App desktop (Tauri, Rust, TypeScript) com assistente de IA, planos de tarefa, voz e aprovações |
 | [🏁 showcase-plataforma-whitelabel](https://github.com/YanRamos1/showcase-plataforma-whitelabel) | Plataforma white-label multi-tenant (Next.js + Payload CMS) com módulo de delivery |
+| [🎮 showcase-gamematch](https://github.com/YanRamos1/showcase-gamematch) | Rede social de jogos (Laravel + Livewire) com recomendações, listas, grupos e chat |
 | [php-locadora](https://github.com/YanRamos1/php-locadora) | API de locadora com PDO, AJAX e MySQL |
 
-> Os três primeiros são **vitrines**: arquitetura, decisões e aprendizados. O código fica em repositórios privados.
+> Os quatro primeiros são **vitrines**: arquitetura, decisões e aprendizados. O código fica em repositórios privados.
 
 ## 📊 GitHub
 
